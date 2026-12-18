@@ -696,6 +696,11 @@ export const bg: Catalog = {
   'saves.pushed_one': '{count} файл е изпратен в RomM',
   'saves.pushed_other': '{count} файла са изпратени в RomM',
   'saves.nothingSent': 'Нищо не е изпратено',
+  'saves.branched':
+    'Друго устройство записа играта първо. Неговият запис остава текущ в RomM, а вашият е запазен в отделен клон.',
+  'saves.keepMine': 'Запази моя запис',
+  'saves.keepMineHint':
+    'Направете записа от това устройство текущ в RomM. Записът от другото устройство ще остане в историята.',
   'saves.noAskAgain': 'Записите ще се изпращат без потвърждение',
   'saves.deleted': '{file} е изтрит {where}',
   'saves.retrodeckPcsx2':

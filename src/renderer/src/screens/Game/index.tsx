@@ -239,7 +239,10 @@ function GameContent({
     confirmingPush,
     setConfirmingPush,
     deleting,
-    setDeleting
+    setDeleting,
+    branched,
+    keepMine,
+    noteBranched
   } = useGameSaves(romId, subjectOf)
 
   const {
@@ -266,7 +269,8 @@ function GameContent({
     entry,
     subjectOf,
     afterSession: reload,
-    onPendingPush: setConfirmingPush
+    onPendingPush: setConfirmingPush,
+    onBranched: noteBranched
   })
   const {
     players,
@@ -871,7 +875,14 @@ function GameContent({
               <DetailsTab rom={rom} entry={entry} played={played} />
             ) : null}
             {activeTab === 'saves' ? (
-              <SavesTab assets={assets} entry={entry} onDelete={(asset) => setDeleting(asset)} />
+              <SavesTab
+                assets={assets}
+                entry={entry}
+                onDelete={(asset) => setDeleting(asset)}
+                branched={branched}
+                onKeepMine={() => void keepMine()}
+                busy={working || running || offline === true}
+              />
             ) : null}
             {activeTab === 'files' ? (
               <FilesTab

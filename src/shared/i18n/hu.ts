@@ -696,6 +696,11 @@ export const hu: Catalog = {
   'saves.pushed_one': '{count} fájl elküldve a RomM-be',
   'saves.pushed_other': '{count} fájl elküldve a RomM-be',
   'saves.nothingSent': 'Semmi nem lett elküldve',
+  'saves.branched':
+    'Egy másik eszköz előbb mentett. Annak a mentése maradt az aktuális a RomM-ban, a saját mentésed pedig külön ágra került.',
+  'saves.keepMine': 'Saját megtartása',
+  'saves.keepMineHint':
+    'Ennek az eszköznek a mentése lesz az aktuális a RomM-ban. A másik eszköz mentése megmarad az előzményekben.',
   'saves.noAskAgain': 'A mentések kérdés nélkül lesznek elküldve',
   'saves.deleted': '{file} törölve {where}',
   'saves.retrodeckPcsx2':

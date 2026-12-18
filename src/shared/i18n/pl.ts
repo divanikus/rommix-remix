@@ -693,6 +693,11 @@ export const pl: Catalog = {
   'saves.pushed_one': 'Wysłano {count} plik do RomM',
   'saves.pushed_other': 'Wysłano {count} pliku do RomM',
   'saves.nothingSent': 'Niczego nie wysłano',
+  'saves.branched':
+    'Gra została wcześniej zapisana na innym urządzeniu. Tamten zapis pozostaje aktualny w RomM, a Twój trafił do osobnej gałęzi.',
+  'saves.keepMine': 'Zachowaj mój zapis',
+  'saves.keepMineHint':
+    'Ustaw zapis z tego urządzenia jako aktualny w RomM. Zapis z drugiego urządzenia pozostanie w historii.',
   'saves.noAskAgain': 'Zapisy będą wysyłane bez pytania',
   'saves.deleted': 'Usunięto {file} {where}',
   'saves.retrodeckPcsx2':

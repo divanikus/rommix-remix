@@ -663,6 +663,11 @@ export const zhCN: Catalog = {
   'saves.pushed_one': '已发送 {count} 个文件到 RomM',
   'saves.pushed_other': '已发送 {count} 个文件到 RomM',
   'saves.nothingSent': '未发送任何内容',
+  'saves.branched':
+    '另一台设备先保存了游戏。RomM 仍将那台设备的存档作为当前存档，您的存档已保存在单独的分支中。',
+  'saves.keepMine': '保留我的存档',
+  'saves.keepMineHint':
+    '将此设备的存档设为 RomM 上的当前存档。另一台设备的存档会保留在历史记录中。',
   'saves.noAskAgain': '以后发送存档将不再询问',
   'saves.deleted': '已删除{where}的 {file}',
   'saves.retrodeckPcsx2':

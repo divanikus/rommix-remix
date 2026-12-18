@@ -4,8 +4,8 @@ This is a source fork of [leclercb/rommix](https://github.com/leclercb/rommix),
 with the original MIT license and Git history preserved. `main` carries the fork;
 an `upstream` remote tracks the original project.
 
-The current fork version is **0.27.0-remix.1**, based on upstream **0.27.0**
-(`da0a4e2`). See the [changelog](CHANGELOG.md) for changes since the previous fork
+The current fork version is **0.28.0-remix.1**, based on upstream **0.28.0**
+(`676f949`). See the [changelog](CHANGELOG.md) for changes since the previous fork
 release. Changing the source version alone does not publish a release.
 
 ## Feature history

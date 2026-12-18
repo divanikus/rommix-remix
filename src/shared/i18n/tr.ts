@@ -687,6 +687,11 @@ export const tr: Catalog = {
   'saves.pushed_one': "{count} dosya RomM'ye gönderildi",
   'saves.pushed_other': "{count} dosya RomM'ye gönderildi",
   'saves.nothingSent': 'Hiçbir şey gönderilmedi',
+  'saves.branched':
+    'Başka bir cihaz daha önce kaydetti. RomM’da o cihazın kaydı güncel kaldı, sizin kaydınız ise ayrı bir dalda saklandı.',
+  'saves.keepMine': 'Benimkini koru',
+  'saves.keepMineHint':
+    'Bu cihazdaki kaydı RomM’da güncel kayıt olarak ayarla. Diğer cihazın kaydı geçmişte kalacak.',
   'saves.noAskAgain': 'Kayıtlar sorulmadan gönderilecek',
   'saves.deleted': '{file} {where} silindi',
   'saves.retrodeckPcsx2':

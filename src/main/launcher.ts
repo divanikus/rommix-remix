@@ -264,6 +264,7 @@ export class Launcher {
         error,
         uploadedSaves: 0,
         uploadedStates: 0,
+        branchedSaves: 0,
         pendingPush: null,
         playSeconds: 0
       }
@@ -416,6 +417,7 @@ export class Launcher {
       // wrong message, not a lost save.
       let uploadedSaves = 0
       let uploadedStates = 0
+      let branchedSaves = 0
       let pushError: string | null = null
       /**
        * What the session wrote, when the user has asked to see it first.
@@ -452,11 +454,13 @@ export class Launcher {
           const pushed = await this.saveSync.push(target, since)
           uploadedSaves = pushed.saves
           uploadedStates = pushed.states
+          branchedSaves = pushed.branched
           log.info('launch', 'session saves pushed', {
             romId: rom.id,
             saves: uploadedSaves,
             states: uploadedStates,
-            failed: pushed.failed
+            failed: pushed.failed,
+            branched: pushed.branched
           })
           /**
            * Files the server would not take, which is not an exception.
@@ -469,6 +473,8 @@ export class Launcher {
           if (pushed.failed > 0) {
             pushError = t('error.savesNotSent', { count: pushed.failed })
             this.rememberUnsent(rom.id, since)
+          } else if (pushed.branched > 0) {
+            pushError = t('saves.branched')
           }
         } catch (cause) {
           pushError = (cause as Error).message
@@ -517,6 +523,7 @@ export class Launcher {
         error: [exit.startupError, ...notes].filter(Boolean).join(' ') || null,
         uploadedSaves,
         uploadedStates,
+        branchedSaves,
         pendingPush: pendingPush && pendingPush.files.length > 0 ? pendingPush : null,
         playSeconds
       }
