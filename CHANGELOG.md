@@ -4,6 +4,27 @@ Newest first. `npm run release` adds the entry for a version, falling back to th
 commit subjects and ids since the previous tag — so write the section by hand
 before releasing if you want prose instead. See [Releasing](README.md#releasing).
 
+## 0.28.0-remix.1 — 2026-12-18
+
+This release brings [RomMix 0.28.0](https://github.com/leclercb/rommix/releases/tag/v0.28.0)
+to Remix, including support for RomM 5.5.2.
+
+- **Save sync across devices.** On servers that support save channels, the
+  Saves tab shows the channel for each save. Older servers still use slots.
+  Emulator states sync separately.
+- **Conflicting saves.** If another device saved first, RomM keeps your
+  upload on a separate branch. Open the Saves tab on the game card and
+  choose **Keep mine** to make this game's pending local saves current,
+  or use **Pull saves** to get the server copies. The conflict messages
+  are available in all 21 locales.
+- **PDF manuals.** The Manual tab now opens PDFs when RomM supplies a path
+  relative to its resources folder.
+- **Runtime updates.** Updated Electron to 45.7.0 and refreshed dependencies.
+
+**Before deleting a save on RomM**, check the channel name. Deleting its
+current save removes the channel. RomM keeps the current and pinned
+snapshots as archival backups.
+
 ## 0.28.0 — 2026-12-18
 
 - chore: update dependencies and the release action (f4601c7)
